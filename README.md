@@ -17,10 +17,28 @@ Cuatro puzles japoneses en el navegador, en pixel art multicolor, con tres nivel
 ## Los puzles
 
 120 puzles, 10 por juego y nivel. Ninguno está copiado: se generan y después se comprueban
-uno a uno con un solucionador propio, de modo que **todos tienen una única solución** y se
-pueden sacar por lógica, sin probar al azar.
+uno a uno con solucionadores propios. Los 120 pasan dos pruebas distintas:
 
-- En `gen/` están los generadores y el verificador (Python); producen `puzles.js` ya comprobado.
+1. **Solución única.** Un contador de soluciones recorre el puzle entero y se detiene en
+   cuanto encuentra una segunda. Ninguno la tiene.
+2. **Se resuelve razonando.** Un segundo solucionador juega como una persona, con dos
+   técnicas: *reglas directas* (lo que está forzado mirando una pista, un vértice o una
+   casilla) y *prueba corta* (suponer algo, ver que se contradice enseguida y quedarse con
+   lo contrario). Los 120 se terminan así, **sin elegir nunca a ciegas**.
+
+Son dos cosas distintas: un puzle puede tener solución única y aun así no haber manera de
+llegar a ella razonando. La dificultad de cada nivel está medida con la segunda prueba,
+no con el número de pistas:
+
+| Juego | Medio | Difícil | Maestro |
+|---|---|---|---|
+| Shikaku | 3,2 rondas · 15 deducciones | 4,5 · 22 | 6,1 · 29 |
+| Slitherlink | solo reglas directas | prueba corta | prueba corta, tablero 10×10 |
+| Herugolf | 4 golpes forzados | 5,6 | 8 |
+| Akari | 2,8 rondas · 17 deducciones | 36 | 50 |
+
+- En `gen/` están los generadores, el verificador y `logica.py`, que es el que mide las
+  deducciones; producen `puzles.js` ya comprobado.
 - Cada puzle guarda también su solución, que es lo que usan los botones **Pista** y **Solución**.
 
 ## Detalles
