@@ -3,7 +3,7 @@
 Cuatro puzles japoneses en el navegador, en pixel art multicolor, con tres niveles cada uno:
 **Medio**, **Difícil** y **Maestro**.
 
-👉 **[Jugar](https://spyder-cripto.github.io/cuatro-de-nikoli/)**
+👉 **[Jugar](https://spyder-cripto.github.io/nikoli/)**
 
 ## Los juegos
 
