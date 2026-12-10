@@ -28,12 +28,14 @@ uno a uno con solucionadores propios. Los 120 pasan dos pruebas distintas:
 
 Son dos cosas distintas: un puzle puede tener solución única y aun así no haber manera de
 llegar a ella razonando. La dificultad de cada nivel está medida con la segunda prueba,
-no con el número de pistas:
+no con el número de pistas. En Slitherlink, de hecho, se quitan todas las pistas que el
+razonamiento aguante, empezando por los unos y doses, que es lo que deja tableros de
+ceros y treses:
 
 | Juego | Medio | Difícil | Maestro |
 |---|---|---|---|
 | Shikaku | 3,2 rondas · 15 deducciones | 4,5 · 22 | 6,1 · 29 |
-| Slitherlink | solo reglas directas | prueba corta | prueba corta, tablero 10×10 |
+| Slitherlink | solo reglas directas | prueba corta · 22 pistas de 64 | prueba corta · 33 pistas de 100 |
 | Herugolf | 4 golpes forzados | 5,6 | 8 |
 | Akari | 2,8 rondas · 17 deducciones | 36 | 50 |
 
