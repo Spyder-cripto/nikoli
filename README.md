@@ -27,17 +27,23 @@ uno a uno con solucionadores propios. Los 120 pasan dos pruebas distintas:
    lo contrario). Los 120 se terminan así, **sin elegir nunca a ciegas**.
 
 Son dos cosas distintas: un puzle puede tener solución única y aun así no haber manera de
-llegar a ella razonando. La dificultad de cada nivel está medida con la segunda prueba,
-no con el número de pistas. En Slitherlink, de hecho, se quitan todas las pistas que el
-razonamiento aguante, empezando por los unos y doses, que es lo que deja tableros de
-ceros y treses:
+llegar a ella razonando.
 
-| Juego | Medio | Difícil | Maestro |
+**Ningún nivel se resuelve solo con reglas directas**, tampoco el medio. Lo que distingue a
+los tres es el tamaño del tablero y cuánta prueba corta hace falta. Y la dificultad no se
+busca quitando pistas, sino quitando las que regalan: un cero en Slitherlink da cuatro
+cruces gratis y un rectángulo de una casilla en Shikaku se coloca solo, así que se retiran
+primero esos y quedan tableros de unos y doses, que dicen mucho menos cada uno.
+
+| Juego | Medio (8×8) | Difícil (10×10) | Maestro (12×12) |
 |---|---|---|---|
-| Shikaku | 3,2 rondas · 15 deducciones | 4,5 · 22 | 6,1 · 29 |
-| Slitherlink | solo reglas directas | prueba corta · 22 pistas de 64 | prueba corta · 33 pistas de 100 |
-| Herugolf | 4 golpes forzados | 5,6 | 8 |
-| Akari | 2,8 rondas · 17 deducciones | 36 | 50 |
+| Shikaku | 4 deducciones por prueba corta | 9 | 10 |
+| Slitherlink | 27 | 46 | 64 |
+| Herugolf | 4 caminos descartados | 5 | 7 |
+| Akari | 22 deducciones por prueba corta | 33 | 37 |
+
+En Slitherlink maestro, las reglas directas no aportan **nada**: el 100% de las marcas sale
+de suponer y comprobar.
 
 - En `gen/` están los generadores, el verificador y `logica.py`, que es el que mide las
   deducciones; producen `puzles.js` ya comprobado.
